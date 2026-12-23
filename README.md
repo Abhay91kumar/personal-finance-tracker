@@ -41,3 +41,4 @@ Frontend: `VITE_API_URL` (defaults to http://localhost:8080/api).
 - `GET|POST /api/budgets`, `DELETE /api/budgets/{id}`
 
 All transaction and budget endpoints require `Authorization: Bearer <token>`. Data is scoped to the authenticated user.
+# personal-finance-tracker
