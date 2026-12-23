@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal Finance Tracker
 
 A full-stack personal finance dashboard built with React, Tailwind CSS, Spring Boot, MongoDB and JWT.
@@ -42,3 +43,6 @@ Frontend: `VITE_API_URL` (defaults to http://localhost:8080/api).
 
 All transaction and budget endpoints require `Authorization: Bearer <token>`. Data is scoped to the authenticated user.
 # personal-finance-tracker
+=======
+# personal-finance-tracker
+>>>>>>> f088aa7300b0e90d523675172ca797bb82510c3c
